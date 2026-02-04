@@ -1,0 +1,28 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled executables
+*.out
+*.exe
+*.app
+
+# Libraries
+*.a
+*.so
+*.dylib
+*.lib
+*.dll
+
+# Debug files
+*.dSYM/
+*.su
+*.gch
+*.pch
+
+# Dependencies
+*.d
+
+# Build directories
+build/
+dist/
